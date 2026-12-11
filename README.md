@@ -23,23 +23,20 @@ A feature-rich, responsive, and real-time chat platform built using HTML, CSS, J
 ## Project Structure
 
 ```text
-├── index (1).html   # Main HTML layout including chat, drawing panel, and Instagram sections
+├── index.html       # Main HTML layout including chat, drawing panel, and Instagram sections
 ├── style.css        # Stylesheet for responsive design, UI elements, and animations
-├── script.js        # Core logic for Firebase integration, chat, media, and canvas handling
-├── laugh.jpg        # Asset: Laughing emoji image
-├── smile.jpg        # Asset: Smiling emoji image
-└── heart.jpg        # Asset: Heart image
+└── script.js        # Core logic for Firebase integration, chat, media, and canvas handling
 ```
 
 
 1. **Run the Application:**
    - Because of browser security constraints regarding microphone access (for voice notes) and module imports, you should run this project on a local web server.
-   - If using VS Code, install the **Live Server** extension, right-click `index (1).html`, and select "Open with Live Server".
+   - If using VS Code, install the **Live Server** extension, right-click `index.html`, and select "Open with Live Server".
    - Alternatively, use Python's built-in server:
      ```bash
      python -m http.server 8000
      ```
-     Then navigate to `http://localhost:8000/index (1).html` in your browser.
+     Then navigate to `http://localhost:8000/index.html` in your browser.
 
 ## Usage
 1. Enter your username in the "Your username" field.
