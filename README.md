@@ -25,15 +25,12 @@ A feature-rich, responsive, and real-time chat platform built using HTML, CSS, J
 ```text
 ├── index.html       # Main HTML layout including chat, drawing panel, and Instagram sections
 ├── style.css        # Stylesheet for responsive design, UI elements, and animations
-├── script.js        # Core logic for Firebase integration, chat, media, and canvas handling
-├── laugh.jpg        # Asset: Laughing emoji image
-├── smile.jpg        # Asset: Smiling emoji image
-└── heart.jpg        # Asset: Heart image
+└── script.js        # Core logic for Firebase integration, chat, media, and canvas handling
 ```
 
 ## Run locally
 
-Run the app on a local server so the browser can request microphone access for voice notes.
+Run the app on a local server to support module imports and microphone access for voice notes.
 
 In VS Code, install the **Live Server** extension, right-click `index.html`, and select "Open with Live Server".
 
